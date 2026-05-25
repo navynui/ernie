@@ -1,0 +1,17 @@
+services:
+  cli:
+    build: .
+    image: ernie-cli:latest
+    working_dir: /app
+    volumes:
+      - .:/app
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    environment:
+      - HF_HOME=/app/.cache/huggingface
+      - PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True

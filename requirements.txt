@@ -1,0 +1,9 @@
+# ERNIE-Image-Turbo Dependencies
+accelerate
+transformers
+diffusers
+huggingface_hub
+python-dotenv
+unsloth[colab-new] @ git+https://github.com/unslothai/unsloth.git
+peft
+trl

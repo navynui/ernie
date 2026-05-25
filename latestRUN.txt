@@ -1,0 +1,25 @@
+From Running:
+./ernie-cli.sh -p "A majestic cyberpunk city" -r "1024x1024"
+
+
+...ERROR
+rch/utils/weak.py' -> '/opt/conda/lib/python3.10/site-packages/~orch/utils/weak.py'"), ('/opt/conda/lib/python3.10/site-packages/torch/version.py', '/opt/conda/lib/python3.10/site-packages/~orch/version.py', "[Errno 28] No space left on device: '/opt/conda/lib/python3.10/site-packages/torch/version.py' -> '/opt/conda/lib/python3.10/site-packages/~orch/version.py'")]
+529.8 
+------
+Dockerfile:12
+
+--------------------
+
+  10 |     
+
+  11 |     # Install python dependencies
+
+  12 | >>> RUN pip install --no-cache-dir -r requirements.txt
+
+  13 |     
+
+  14 |     # Create non-root user (optional, but good practice if not needed)
+
+--------------------
+
+failed to solve: process "/bin/sh -c pip install --no-cache-dir -r requirements.txt" did not complete successfully: exit code: 1
